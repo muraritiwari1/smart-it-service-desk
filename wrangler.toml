@@ -1,0 +1,14 @@
+name = "smart-it-service-desk"
+main = "src/worker.py"
+compatibility_date = "2026-12-17"
+compatibility_flags = ["python_workers"]
+
+[assets]
+directory = "src/web"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "smart-it-service-desk-demo"
+database_id = "33f67c87-be2b-4ea2-83b6-53ce167c32d5"
+migrations_dir = "migrations"

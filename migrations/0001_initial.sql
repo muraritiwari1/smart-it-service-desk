@@ -1,0 +1,8 @@
+PRAGMA foreign_keys = ON;
+CREATE TABLE IF NOT EXISTS employees (id TEXT PRIMARY KEY, name TEXT NOT NULL, email TEXT UNIQUE NOT NULL, department TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS knowledge_articles (id TEXT PRIMARY KEY, title TEXT NOT NULL, category TEXT NOT NULL, body TEXT NOT NULL, keywords TEXT NOT NULL DEFAULT '');
+CREATE TABLE IF NOT EXISTS tickets (id TEXT PRIMARY KEY, title TEXT NOT NULL, description TEXT NOT NULL, category TEXT NOT NULL, priority TEXT NOT NULL, status TEXT NOT NULL, assignee TEXT NOT NULL, created_at TEXT NOT NULL, duplicate_of TEXT);
+CREATE TABLE IF NOT EXISTS password_reset_requests (id TEXT PRIMARY KEY, employee_id TEXT NOT NULL, status TEXT NOT NULL, created_at TEXT NOT NULL, approved_by TEXT, simulated_at TEXT);
+CREATE TABLE IF NOT EXISTS approval_history (id INTEGER PRIMARY KEY AUTOINCREMENT, request_id TEXT NOT NULL, approver TEXT NOT NULL, decision TEXT NOT NULL, created_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS audit_events (id INTEGER PRIMARY KEY AUTOINCREMENT, event_type TEXT NOT NULL, entity_id TEXT NOT NULL, details TEXT NOT NULL, created_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS evaluation_results (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT NOT NULL, metrics TEXT NOT NULL, created_at TEXT NOT NULL);

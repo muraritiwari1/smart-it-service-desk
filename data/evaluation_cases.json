@@ -1,0 +1,56 @@
+{
+  "classification": [
+    {"text":"employee's workspace single sign-on loops back to login", "label":"identity_access"},
+    {"text":"new colleague lacks mailbox group entitlements after start date", "label":"identity_access"},
+    {"text":"wired desk connection gets a self assigned address", "label":"network"},
+    {"text":"internal names do not resolve on the corporate wireless", "label":"network"},
+    {"text":"company Mac requests its device management profile again", "label":"endpoint"},
+    {"text":"Windows portal blocks enrollment due to device compliance state", "label":"endpoint"},
+    {"text":"licensed spreadsheet package is missing from the app catalog", "label":"software"},
+    {"text":"please deploy the publisher tool to my workstation", "label":"software"},
+    {"text":"trackpad click stops working when the portable computer runs on battery", "label":"hardware"},
+    {"text":"headset cable is damaged and audio cuts out", "label":"hardware"},
+    {"text":"an unexpected access approval prompt appeared while I was away", "label":"security"},
+    {"text":"files have changed extensions and a ransom note appeared", "label":"security"},
+    {"text":"meeting room wall clock shows yesterday's date", "label":"unknown"},
+    {"text":"desk hub has an amber light but no error text or identified service", "label":"unknown"}
+  ],
+  "retrieval": [
+    {"query":"Okta SSO account locked sign-in", "article_id":"kb-okta"},
+    {"query":"authenticator MFA code rejected", "article_id":"kb-mfa"},
+    {"query":"SCIM provisioning user group delay", "article_id":"kb-scim"},
+    {"query":"Google Workspace account access sign in", "article_id":"kb-workspace"},
+    {"query":"repeated directory password lockout", "article_id":"kb-lockout"},
+    {"query":"DNS name resolution and DHCP address", "article_id":"kb-dns-dhcp"},
+    {"query":"VPN remote access tunnel disconnect", "article_id":"kb-vpn"},
+    {"query":"Jamf Mac device enrollment profile", "article_id":"kb-jamf"},
+    {"query":"Intune Company Portal enrollment compliance", "article_id":"kb-intune"},
+    {"query":"new employee access onboarding checklist", "article_id":"kb-onboarding"},
+    {"query":"triage unknown incident impact priority", "article_id":"kb-triage"},
+    {"query":"forgotten password request human approval", "article_id":"kb-reset"},
+    {"query":"install approved application software", "article_id":"kb-install"},
+    {"query":"broken laptop keyboard hardware", "article_id":"kb-laptop"}
+  ],
+  "duplicates": [
+    {"left":"VPN tunnel disconnects for remote work", "right":"Remote VPN tunnel disconnects when working remotely", "duplicate":true},
+    {"left":"Okta account locked after sign in", "right":"My Okta sign-in says account locked", "duplicate":true},
+    {"left":"MFA push not reaching phone", "right":"Authenticator push does not arrive on mobile", "duplicate":true},
+    {"left":"broken laptop display", "right":"Cannot resolve internal DNS names", "duplicate":false},
+    {"left":"request approved editor installation", "right":"Employee requests new VPN access", "duplicate":false},
+    {"left":"phishing email reported", "right":"Laptop battery does not charge", "duplicate":false}
+  ],
+  "priority": [
+    {"text":"one user cannot sign in to mail", "metadata":{}, "priority":"medium"},
+    {"text":"phishing message may have captured credentials", "metadata":{}, "priority":"critical"},
+    {"text":"production payment service outage for everyone", "metadata":{"affected_users":80,"service_criticality":"critical"}, "priority":"critical"},
+    {"text":"remote access disruption affecting a department", "metadata":{"affected_users":30}, "priority":"high"},
+    {"text":"request normal application install", "metadata":{"impact":"low","urgency":"low"}, "priority":"medium"}
+  ],
+  "ticket_workflows": [
+    {"title":"Self-service Okta help", "text":"Okta SSO sign in loops back to login", "expected_ticket":false},
+    {"title":"Unclear workflow symptom", "text":"An unfamiliar device behavior has no known service or error", "expected_ticket":true},
+    {"title":"Phishing report", "text":"I clicked a phishing email and credentials may be exposed", "expected_ticket":true},
+    {"title":"High impact VPN outage", "text":"VPN outage affects everyone in production", "expected_ticket":true, "metadata":{"service_criticality":"critical","affected_users":80}},
+    {"title":"Possible repeated incident", "text":"Remote VPN tunnel disconnects for home workers", "expected_ticket":true, "baseline":{"id":"seed-ticket-1","description":"VPN tunnel disconnects for remote work","status":"open"}}
+  ]
+}

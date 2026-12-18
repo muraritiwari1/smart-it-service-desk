@@ -1,0 +1,14 @@
+[project]
+name = "smart-it-service-desk"
+version = "0.1.0"
+description = "A demo intelligent IT service desk for Cloudflare Python Workers"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "workers-py>=1.17.10",
+]

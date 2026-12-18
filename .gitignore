@@ -1,0 +1,35 @@
+# Python and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+htmlcov/
+
+# Local dependencies and Cloudflare tooling/auth cache
+.venv/
+.venv-workers/
+venv/
+python_modules/
+pylock.toml
+.wrangler/
+node_modules/
+dist/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+.dev.vars
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editor and OS noise
+.DS_Store
+.idea/
+.vscode/
+*.swp

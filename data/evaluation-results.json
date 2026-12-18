@@ -1,0 +1,76 @@
+{
+  "local_evaluation_runtime_ms": 15.456,
+  "metrics": {
+    "classification_accuracy": 0.7142857142857143,
+    "classification_case_count": 14,
+    "duplicate_case_count": 6,
+    "duplicate_detection_accuracy": 0.8333333333333334,
+    "duplicate_f1": 0.8,
+    "duplicate_precision": 1.0,
+    "duplicate_recall": 0.6666666666666666,
+    "f1_macro": 0.6904857142857143,
+    "knowledge_retrieval_accuracy": 1.0,
+    "knowledge_retrieval_hit_rate_at_3": 1.0,
+    "method_note": "Deterministic authored sample; not an independently reviewed production benchmark.",
+    "password_reset_case_count": 1,
+    "password_reset_workflow_success_rate": 1.0,
+    "per_class": {
+      "endpoint": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 2
+      },
+      "hardware": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 2
+      },
+      "identity_access": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 2
+      },
+      "network": {
+        "f1": 0.6667,
+        "precision": 1.0,
+        "recall": 0.5,
+        "support": 2
+      },
+      "security": {
+        "f1": 0,
+        "precision": 0,
+        "recall": 0.0,
+        "support": 2
+      },
+      "software": {
+        "f1": 0.6667,
+        "precision": 1.0,
+        "recall": 0.5,
+        "support": 2
+      },
+      "unknown": {
+        "f1": 0.5,
+        "precision": 0.3333,
+        "recall": 1.0,
+        "support": 2
+      }
+    },
+    "precision_macro": 0.7619,
+    "priority_accuracy": 1.0,
+    "priority_case_count": 5,
+    "recall_macro": 0.7142857142857143,
+    "request_processing_wall_ms_max": 0.5895350000173494,
+    "request_processing_wall_ms_mean": 0.5672203748758875,
+    "request_timing_note": "Local Python DemoService wall time; excludes Worker startup, D1 and network, and is not Cloudflare CPU time.",
+    "retrieval_case_count": 14,
+    "runtime_note": "Local Python wall time for this metric computation; not Cloudflare Worker CPU time.",
+    "scenario_count": 8,
+    "ticket_creation_success_rate": 1.0,
+    "ticket_workflow_case_count": 5
+  },
+  "name": "bundled-demo-v4",
+  "runtime_note": "Local Python wall clock; not a Cloudflare Worker CPU measurement."
+}
